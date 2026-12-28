@@ -4,11 +4,11 @@ go 1.27.4
 
 require (
 	github.com/fergusstrange/embedded-postgres v1.34.0
-	github.com/jackc/pgx/v5 v5.13.0
+	github.com/jackc/pgx/v5 v5.14.0
 	github.com/joho/godotenv v1.5.1
-	github.com/posthog/posthog-go/v2 v2.1.1
+	github.com/posthog/posthog-go/v2 v2.24.1
 	golang.org/x/oauth2 v0.38.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
